@@ -74,7 +74,7 @@ function App() {
 
         <section id="home" className="relative z-10 mx-auto w-full max-w-4xl text-center">
           <h1 className="text-4xl font-semibold tracking-tight text-white sm:text-5xl">
-            AI News Agent
+            Headlinr
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-base text-slate-400 sm:text-lg">
             Get latest news instantly
