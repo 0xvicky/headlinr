@@ -1,24 +1,101 @@
+# =========================
+
+# 🔐 ENV FILES (ANY DEPTH)
+
+# =========================
+
+.env
+.env.*
+*.env
+
+# =========================
+
+# 🐍 PYTHON (BACKEND)
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
 # Logs
-logs
+
 *.log
+
+# =========================
+
+# ⚛️ NODE / FRONTEND
+
+# =========================
+
+node_modules/
+dist/
+build/
+.vite/
+.next/
+
+# Logs
+
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# =========================
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# 🧠 LANGCHAIN / AI
+
+# =========================
+
+*.sqlite
+*.db
+chroma/
+vectorstore/
+.cache/
+
+# =========================
+
+# 🖥️ OS FILES
+
+# =========================
+
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+
+# =========================
+
+# 🧪 TEST / TEMP
+
+# =========================
+
+.coverage
+.pytest_cache/
+tmp/
+temp/
+
+# =========================
+
+# 🔧 IDE / EDITOR
+
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo

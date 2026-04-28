@@ -28,7 +28,7 @@ function App() {
     setLastSearch(term)
 
     try {
-      const response = await fetch('/api/news', {
+      const response = await fetch('http://127.0.0.1:8000/get_news', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -41,7 +41,7 @@ function App() {
       }
 
       const data = await response.json()
-      const items = Array.isArray(data) ? data.slice(0, 5) : []
+      const items = Array.isArray(data?.summary)? data?.summary : []
       setResults(items)
       setStatus('success')
     } catch (err) {
